@@ -15,6 +15,7 @@ public class Book {
     private String title;
     @Min(value = 0,message = "stock cannot be negetive")
     private int stock;
+    
 
     public Book() {
     }
